@@ -1,7 +1,11 @@
 # FactCheckDemo
 
-FactCheckDemo was generated with [Angular CLI](https://github.com/angular/angular-cli) version 1.7.3, 
-Nodejs v8.9.4 and npm 5.8.0  .
+[FactCheck](https://github.com/dice-group/FactCheck) is an algorithm that validates facts by finding evidences on the web to approve or deny a query.
+
+[FactCheckDemo](https://github.com/Fahad-Anwar/factcheck-demo) is Front-end which lets users to enter **subject**, **predicate** and **object** or a (ttl) **file** and submit to [factcheck-api](https://github.com/danishahmed92/factcheck-api) for fact checking. 
+
+This demo is created with [Angular CLI](https://github.com/angular/angular-cli) version 1.7.3, 
+Nodejs v8.9.4 and Npm v5.8.0  .
 
 ## Prerequisites
 Before you can use Angular CLI, you must have Node.js v8.9.4 and npm 5.8.0 or higher installed on your system.
@@ -15,17 +19,16 @@ $ npm -v # => displays your npm version
 ```
 
 
-## Usage
+## Usage Instructions
 
 1. Clone this repository in Visual Studio Code or any other IDE of your choice.
 2. Locate to the root directory of the project using command prompt.
-3. run command 
-' ng serve '
-4. localhost is up on port 4200. Now open internet browser and type [localhost://4200](localhost://4200) .
+3. run command ' ng serve '
+4. localhost is up on port 4200. Now open internet browser and type [http://localhost://4200](http://localhost://4200) .
  
 ## Development server
 
-Run ` ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+Run `ng serve` for a dev server. Navigate to [http://localhost://4200](http://localhost://4200). The app will automatically reload if you change any of the source files.
 
 ## Build
 
@@ -42,4 +45,3 @@ Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protrac
 ## Further help
 
 To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI README](https://github.com/angular/angular-cli/blob/master/README.md).
-
